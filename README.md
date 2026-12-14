@@ -38,6 +38,10 @@ Página React Router -> https://reactrouter.com/en/main
 
 Página Firebase -> https://firebase.google.com/
 
+### Despliegue en Netlify
+
+Usa `npm run build` como comando de compilación y `dist` como directorio de publicación. El archivo `public/_redirects` permite que React Router gestione las rutas al acceder directamente o actualizar la página.
+
 ### Login Page
 ![image](https://github.com/user-attachments/assets/b5842832-f691-48d6-adcd-9508c1fdebac)
 
